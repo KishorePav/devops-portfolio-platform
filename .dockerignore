@@ -1,0 +1,9 @@
+.git
+.github
+.terraform
+infra
+deploy
+docs
+*.md
+coverage.out
+

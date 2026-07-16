@@ -1,0 +1,13 @@
+.idea/
+.vscode/
+.DS_Store
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+coverage.out
+bin/
+dist/
+
